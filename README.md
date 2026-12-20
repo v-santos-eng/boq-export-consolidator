@@ -1,5 +1,7 @@
 # BoQ Export Consolidator
 
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-1%20passed-brightgreen) ![License](https://img.shields.io/badge/license-MIT-blue)
+
 Turns a folder of bill-of-quantities CSV exports, one file per sales order or quotation, into a single Excel workbook that Power BI can read directly.
 
 ## The problem
